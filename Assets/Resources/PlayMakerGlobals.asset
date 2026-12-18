@@ -1,0 +1,165 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 42938266, guid: daca89c25bd1813ceecbbbb8555342a7, type: 3}
+  m_Name: PlayMakerGlobals
+  m_EditorClassIdentifier:
+  variables:
+    floatVariables:
+    - useVariable: 1
+      name: FinalScore
+      tooltip:
+      showInInspector: 0
+      networkSync: 0
+      value: 0
+    - useVariable: 1
+      name: MouseSensitivity
+      tooltip:
+      showInInspector: 0
+      networkSync: 0
+      value: 0
+    - useVariable: 1
+      name: SectionX
+      tooltip:
+      showInInspector: 0
+      networkSync: 0
+      value: 0
+    - useVariable: 1
+      name: SectionXmax
+      tooltip:
+      showInInspector: 0
+      networkSync: 0
+      value: 0
+    - useVariable: 1
+      name: SteerForceLeft
+      tooltip:
+      showInInspector: 0
+      networkSync: 0
+      value: -480
+    - useVariable: 1
+      name: SteerForceRight
+      tooltip:
+      showInInspector: 0
+      networkSync: 0
+      value: 480
+    - useVariable: 1
+      name: TrackSpawnerX
+      tooltip:
+      showInInspector: 0
+      networkSync: 0
+      value: 0
+    - useVariable: 1
+      name: WaitOptimizeTime
+      tooltip:
+      showInInspector: 0
+      networkSync: 0
+      value: 0.0166667
+    - useVariable: 1
+      name: sectionXmin
+      tooltip:
+      showInInspector: 0
+      networkSync: 0
+      value: 0
+    intVariables:
+    - useVariable: 1
+      name: HighScoreVar
+      tooltip:
+      showInInspector: 0
+      networkSync: 0
+      value: 0
+    - useVariable: 1
+      name: LapsComplete
+      tooltip:
+      showInInspector: 0
+      networkSync: 0
+      value: 0
+    - useVariable: 1
+      name: Score
+      tooltip:
+      showInInspector: 0
+      networkSync: 0
+      value: 0
+    - useVariable: 1
+      name: SpeedUpCount
+      tooltip:
+      showInInspector: 0
+      networkSync: 0
+      value: 0
+    boolVariables:
+    - useVariable: 1
+      name: SoundOn
+      tooltip:
+      showInInspector: 0
+      networkSync: 0
+      value: 0
+    stringVariables:
+    - useVariable: 1
+      name: AllScores
+      tooltip:
+      showInInspector: 0
+      networkSync: 0
+      value:
+    - useVariable: 1
+      name: HUDScore
+      tooltip:
+      showInInspector: 0
+      networkSync: 0
+      value:
+    - useVariable: 1
+      name: Username
+      tooltip:
+      showInInspector: 0
+      networkSync: 0
+      value:
+    vector2Variables: []
+    vector3Variables:
+    - useVariable: 1
+      name: DeathVelocity
+      tooltip:
+      showInInspector: 0
+      networkSync: 0
+      value: {x: 0, y: 0, z: 0}
+    colorVariables: []
+    rectVariables: []
+    quaternionVariables: []
+    gameObjectVariables: []
+    objectVariables: []
+    materialVariables: []
+    textureVariables: []
+    arrayVariables: []
+    enumVariables: []
+    categories:
+    - 
+    variableCategoryIDs: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+  events:
+  - ResetDestroy
+  - destroySelf
+  - HitPeril
+  - Reset Game
+  - CloseIn
+  - PullBack
+  - Airborn
+  - Landed
+  - fall death
+  - collide death
+  - Explode
+  - SetChildVeloc
+  - PauseCam
+  - death complete
+  - SpeedUp
+  - turnon
+  - TunnelRun
+  - SpeedUpNoSpawn
+  - StopSpeedUp
+  - OffsetX
+  - IDNETPostScore
+  - StopAudio
+  - PlayAudio

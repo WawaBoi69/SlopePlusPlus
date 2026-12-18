@@ -1,0 +1,1802 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>10.0.20506</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <RootNamespace></RootNamespace>
+    <ProjectGuid>{78E4E240-883C-5693-44CE-25ABBA85FD64}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <AssemblyName>Assembly-CSharp</AssemblyName>
+    <TargetFrameworkVersion>v4.7.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <BaseDirectory>.</BaseDirectory>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>Temp\bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE;UNITY_5_3_OR_NEWER;UNITY_5_4_OR_NEWER;UNITY_5_5_OR_NEWER;UNITY_5_6_OR_NEWER;UNITY_2017_1_OR_NEWER;UNITY_2017_2_OR_NEWER;UNITY_2017_3_OR_NEWER;UNITY_2017_4_OR_NEWER;UNITY_2018_1_OR_NEWER;UNITY_2018_2_OR_NEWER;UNITY_2018_3_OR_NEWER;UNITY_2018_4_OR_NEWER;UNITY_2018_4_27;UNITY_2018_4;UNITY_2018;UNITY_INCLUDE_TESTS;ENABLE_AUDIO;ENABLE_CACHING;ENABLE_CLOTH;ENABLE_MULTIPLE_DISPLAYS;ENABLE_PHYSICS;ENABLE_SPRITES;ENABLE_GRID;ENABLE_TILEMAP;ENABLE_TERRAIN;ENABLE_TEXTURE_STREAMING;ENABLE_DIRECTOR;ENABLE_UNET;ENABLE_UNITYEVENTS;ENABLE_WEBCAM;ENABLE_WWW;ENABLE_CLOUD_SERVICES_COLLAB;ENABLE_CLOUD_SERVICES_COLLAB_SOFTLOCKS;ENABLE_CLOUD_HUB;ENABLE_CLOUD_PROJECT_ID;ENABLE_CLOUD_SERVICES_USE_WEBREQUEST;ENABLE_CLOUD_SERVICES_UNET;ENABLE_CLOUD_SERVICES_BUILD;ENABLE_CLOUD_LICENSE;ENABLE_EDITOR_HUB;ENABLE_EDITOR_HUB_LICENSE;ENABLE_WEBSOCKET_CLIENT;ENABLE_DIRECTOR_AUDIO;ENABLE_DIRECTOR_TEXTURE;ENABLE_TIMELINE;ENABLE_EDITOR_METRICS;ENABLE_EDITOR_METRICS_CACHING;ENABLE_MANAGED_JOBS;ENABLE_MANAGED_TRANSFORM_JOBS;ENABLE_MANAGED_ANIMATION_JOBS;INCLUDE_DYNAMIC_GI;INCLUDE_GI;ENABLE_MONO_BDWGC;RENDER_SOFTWARE_CURSOR;INCLUDE_PUBNUB;ENABLE_VIDEO;ENABLE_CUSTOM_RENDER_TEXTURE;ENABLE_LOCALIZATION;PLATFORM_WEBGL;UNITY_WEBGL;UNITY_WEBGL_API;UNITY_DISABLE_WEB_VERIFICATION;UNITY_GFX_USE_PLATFORM_VSYNC;ENABLE_CRUNCH_TEXTURE_COMPRESSION;ENABLE_UNITYWEBREQUEST;ENABLE_CLOUD_SERVICES;ENABLE_CLOUD_SERVICES_ADS;ENABLE_CLOUD_SERVICES_ANALYTICS;ENABLE_CLOUD_SERVICES_PURCHASING;ENABLE_CLOUD_SERVICES_CRASH_REPORTING;ENABLE_VR;ENABLE_SPATIALTRACKING;ENABLE_MONO;NET_4_6;ENABLE_PROFILER;UNITY_ASSERTIONS;UNITY_EDITOR;UNITY_EDITOR_64;UNITY_EDITOR_WIN;ENABLE_UNITY_COLLECTIONS_CHECKS;ENABLE_BURST_AOT;UNITY_TEAM_LICENSE;CSHARP_7_OR_LATER;CSHARP_7_3_OR_NEWER</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoWarn>0169</NoWarn>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>Temp\bin\Release\</OutputPath>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoWarn>0169</NoWarn>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <NoConfig>true</NoConfig>
+    <NoStdLib>true</NoStdLib>
+    <AddAdditionalExplicitAssemblyReferences>false</AddAdditionalExplicitAssemblyReferences>
+    <ImplicitlyExpandNETStandardFacades>false</ImplicitlyExpandNETStandardFacades>
+    <ImplicitlyExpandDesignTimeFacades>false</ImplicitlyExpandDesignTimeFacades>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="UnityEngine">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2018.4.27f1\Editor\Data\Managed/UnityEngine/UnityEngine.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEditor">
+      <HintPath>C:\Program Files\Unity\Hub\Editor\2018.4.27f1\Editor\Data\Managed/UnityEditor.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ActRotatorExample.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ActTesterGUI.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\AdmobAdsController.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\asyncNotification.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\audioList.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\badWord.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\BasicSample.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\basisStuff.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\bitsReference.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\buildingDespawner.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\buildingRegister.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\BuildingsManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ButtonsClickPreventor.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Canvas\GameState.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CanvasSampleOpenFileImage.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CanvasSampleOpenFileText.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CanvasSampleOpenFileTextMultiple.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CanvasSampleSaveFileImage.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CanvasSampleSaveFileText.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CanvasScripts.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ClipPatch.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\Detectors\ActDetectorBase.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\Detectors\InjectionDetector.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\Detectors\ObscuredCheatingDetector.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\Detectors\SpeedHackDetector.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\Detectors\WallHackDetector.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\ObscuredTypes\ObscuredBool.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\ObscuredTypes\ObscuredByte.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\ObscuredTypes\ObscuredChar.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\ObscuredTypes\ObscuredDecimal.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\ObscuredTypes\ObscuredDouble.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\ObscuredTypes\ObscuredFloat.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\ObscuredTypes\ObscuredInt.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\ObscuredTypes\ObscuredLong.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\ObscuredTypes\ObscuredPrefs.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\ObscuredTypes\ObscuredQuaternion.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\ObscuredTypes\ObscuredSByte.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\ObscuredTypes\ObscuredShort.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\ObscuredTypes\ObscuredString.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\ObscuredTypes\ObscuredUInt.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\ObscuredTypes\ObscuredULong.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\ObscuredTypes\ObscuredUShort.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\ObscuredTypes\ObscuredVector2.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\ObscuredTypes\ObscuredVector3.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CodeStage\AntiCheat\Utils\xxHash.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CollideDeathHandler.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Com\Google\Android\Gms\Common\Api\GoogleApiClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Com\Google\Android\Gms\Common\Api\PendingResult.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Com\Google\Android\Gms\Common\Api\Result.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Com\Google\Android\Gms\Common\Api\ResultCallback.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Com\Google\Android\Gms\Common\Api\ResultCallbackProxy.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Com\Google\Android\Gms\Common\Api\Status.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Com\Google\Android\Gms\Common\ConnectionResult.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Com\Google\Android\Gms\Games\Games.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Com\Google\Android\Gms\Games\Games_BaseGamesApiMethodImpl.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Com\Google\Android\Gms\Games\Stats\PlayerStats.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Com\Google\Android\Gms\Games\Stats\PlayerStatsObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Com\Google\Android\Gms\Games\Stats\Stats.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Com\Google\Android\Gms\Games\Stats\Stats_LoadPlayerStatsResult.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Com\Google\Android\Gms\Games\Stats\Stats_LoadPlayerStatsResultObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Com\Google\Android\Gms\Games\Stats\StatsObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\converter.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CreationExample.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\cultureInfoFix.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\CustomActionTest.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\deathHandler.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\DEBUGMenu.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\DeleteAndCreateInSameFrame.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\DetectorsUsageExample.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\directorySelector.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\DontGoThroughThings.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\doubleDeathBandaidFix.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\dreamloLeaderBoard.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\dreamloPromoCode.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\dynamicFrame.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\dynamicObjectInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\dynamicSlopeV.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\enableTracker.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\EnterToPlay.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\f.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\fallOutScript.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\fallOutTest.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\floatParse.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\forceOff.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\FPSCam.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\frame_data.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Freecam.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\FullscreenHandler.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Gallery_Slot.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\galleryManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GameCenter\Achievement.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GameCenter\Service.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Generation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GlobalUIHSVManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Google\Developers\JavaInterfaceProxy.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Google\Developers\JavaObjWrapper.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Android\AdLoaderClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Android\BannerClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Android\CustomNativeTemplateClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Android\InterstitialClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Android\MobileAdsClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Android\NativeExpressAdClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Android\Utils.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Api\AdFailedToLoadEventArgs.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Api\AdLoader.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Api\AdPosition.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Api\AdRequest.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Api\AdSize.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Api\BannerView.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Api\CustomNativeEventArgs.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Api\CustomNativeTemplateAd.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Api\Gender.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Api\InterstitialAd.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Api\Mediation\MediationExtras.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Api\MobileAds.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Api\NativeAdType.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Api\NativeExpressAdView.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Api\Reward.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Api\RewardBasedVideoAd.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Common\DummyClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Common\IAdLoaderClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Common\IBannerClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Common\ICustomNativeTemplateClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Common\IInterstitialClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Common\IMobileAdsClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Common\INativeExpressAdClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Common\IRewardBasedVideoAdClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GoogleMobileAds\Common\Utils.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Android\AndroidTokenClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Android\TokenResult.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Android\TokenResultCallback.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Achievement.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\CommonStatusCodes.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\CommonTypesUtil.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\DataSource.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Events\EventVisibility.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Events\IEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Events\IEventsClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Gravity.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\InvitationReceivedDelegate.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\LeaderboardCollection.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\LeaderboardStart.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\LeaderboardTimeSpan.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Multiplayer\Invitation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Multiplayer\IRealTimeMultiplayerClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Multiplayer\ITurnBasedMultiplayerClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Multiplayer\MatchDelegate.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Multiplayer\MatchOutcome.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Multiplayer\Participant.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Multiplayer\Player.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Multiplayer\RealTimeMultiplayerListener.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Multiplayer\TurnBasedMatch.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Nearby\AdvertisingResult.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Nearby\ConnectionRequest.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Nearby\ConnectionResponse.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Nearby\DummyNearbyConnectionClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Nearby\EndpointDetails.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Nearby\IDiscoveryListener.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Nearby\IMessageListener.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Nearby\INearbyConnectionClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Nearby\InitializationStatus.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Nearby\NearbyConnectionConfiguration.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\PlayerStats.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\ResponseStatus.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\SavedGame\ConflictCallback.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\SavedGame\ConflictResolutionStrategy.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\SavedGame\IConflictResolver.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\SavedGame\ISavedGameClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\SavedGame\ISavedGameMetadata.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\SavedGame\SavedGameMetadataUpdate.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\SavedGame\SavedGameRequestStatus.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\SavedGame\SelectUIStatus.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\ScorePageToken.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\UIStatus.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Video\CaptureOverlayStateListener.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Video\IVideoClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Video\VideoCapabilities.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\Video\VideoCaptureState.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\VideoCaptureMode.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\VideoCaptureOverlayState.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\BasicApi\VideoQualityLevel.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\GameInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\CallbackUtils.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\ConversionUtils.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\Achievement.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\AchievementManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\AndroidPlatformConfiguration.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\Builder.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\CaptureOverlayStateListenerHelper.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\CommonErrorStatus.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\EndpointDiscoveryListenerHelper.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\Event.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\EventManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\GameServices.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\InternalHooks.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\IosPlatformConfiguration.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\Leaderboard.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\LeaderboardManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\MessageListenerHelper.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\MultiplayerInvitation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\MultiplayerParticipant.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\NearbyConnections.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\NearbyConnectionsBuilder.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\NearbyConnectionsStatus.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\NearbyConnectionTypes.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\ParticipantResults.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\Player.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\PlayerManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\PlayerStats.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\RealTimeEventListenerHelper.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\RealTimeMultiplayerManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\RealTimeRoom.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\RealTimeRoomConfig.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\RealTimeRoomConfigBuilder.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\Score.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\ScorePage.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\ScoreSummary.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\Sentinels.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\SnapshotManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\SnapshotMetadata.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\SnapshotMetadataChange.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\SnapshotMetadataChangeBuilder.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\StatsManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\Status.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\SymbolLocation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\TurnBasedMatch.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\TurnBasedMatchConfig.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\TurnBasedMatchConfigBuilder.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\TurnBasedMultiplayerManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\Types.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\VideoCapabilities.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\VideoCaptureState.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\Cwrapper\VideoManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\JavaUtils.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\NativeNearbyConnectionsClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\AndroidPlatformConfiguration.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\BaseReferenceHolder.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\Callbacks.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\CaptureOverlayStateListenerHelper.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\FetchResponse.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\GetCaptureCapabilitiesResponse.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\GetCaptureStateResponse.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\IosPlatformConfiguration.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\IsCaptureAvailableResponse.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\MultiplayerInvitation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\MultiplayerParticipant.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\NativeAchievement.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\NativeAppIdentifier.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\NativeConnectionRequest.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\NativeConnectionResponse.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\NativeEndpointDetails.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\NativeEndpointDiscoveryListenerHelper.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\NativeEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\NativeLeaderboard.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\NativeMessageListenerHelper.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\NativePlayer.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\NativePlayerStats.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\NativeRealTimeRoom.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\NativeScorePageToken.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\NativeSnapshotMetadata.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\NativeSnapshotMetadataChange.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\NativeStartAdvertisingResult.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\NativeTurnBasedMatch.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\NativeVideoCapabilities.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\NativeVideoCaptureState.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\NearbyConnectionsManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\NearbyConnectionsManagerBuilder.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\ParticipantResults.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\PInvokeUtilities.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\PlatformConfiguration.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\PlayerSelectUIResponse.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\RealTimeEventListenerHelper.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\RealtimeRoomConfig.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\RealtimeRoomConfigBuilder.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\TurnBasedMatchConfig.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\PInvoke\TurnBasedMatchConfigBuilder.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\Native\UnsupportedSavedGamesClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\OurUtils\Logger.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\OurUtils\Misc.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\OurUtils\PlatformUtils.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\OurUtils\PlayGamesHelperObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\PlayGamesUserProfile.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\PluginVersion.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\ReportProgress.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GooglePlayGames\TokenClient.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GPGSIds.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GraphicsSettings.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GuiController.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\GuiPercentageAnchor.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\hashFunctions.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\headerStruct.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HoverTooltip.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\hudToggle.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ActivateGameObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AddAnimationClip.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AddComponent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AddExplosionForce.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AddForce.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AddForce2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AddMixingTransform.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AddRelativeForce2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AddScore.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AddScoreWithTime.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AddScoreWithTimeAndComment.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AddScript.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AddTorque.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AddTorque2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AllowSceneActivation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AnimateColor.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AnimateFloat.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AnimateFloatV2.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AnimateFsmAction.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AnimateRect.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AnimateVector3.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AnimationSettings.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AnimatorCrossFade.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AnimatorInterruptMatchTarget.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AnimatorMatchTarget.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AnimatorPlay.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AnimatorStartPlayback.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AnimatorStartRecording.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AnimatorStopPlayback.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AnimatorStopRecording.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AnyKey.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ApplicationOpenUrl.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ApplicationQuit.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ApplicationRunInBackground.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ArrayAdd.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ArrayAddRange.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ArrayClear.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ArrayCompare.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ArrayContains.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ArrayDeleteAt.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ArrayForEach.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ArrayGet.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ArrayGetNext.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ArrayGetRandom.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ArrayLength.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ArrayResize.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ArrayReverse.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ArraySet.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ArrayShuffle.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ArraySort.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ArrayTransferValue.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AudioMute.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AudioPause.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AudioPlay.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AudioStop.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\AxisEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\BaseAnimationAction.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\BaseFsmVariableAction.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\BaseFsmVariableIndexAction.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\BaseLogAction.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\BlendAnimation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Blink.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\BoolAllTrue.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\BoolAnyTrue.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\BoolChanged.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\BoolFlip.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\BoolNoneTrue.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\BoolOperator.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\BoolTest.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\BroadcastEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\BuildString.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\CallMethod.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\CallStaticMethod.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\CameraFadeIn.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\CameraFadeOut.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\CapturePoseAsAnimationClip.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Collision2dEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\CollisionEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ColorInterpolate.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ColorRamp.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Comment.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ComponentAction.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ControllerIsGrounded.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ControllerMove.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ControllerSettings.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ControllerSimpleMove.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ConvertBoolToColor.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ConvertBoolToFloat.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ConvertBoolToInt.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ConvertBoolToString.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ConvertEnumToString.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ConvertFloatToInt.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ConvertFloatToString.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ConvertIntToFloat.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ConvertIntToString.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ConvertMaterialToObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ConvertSecondsToString.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ConvertStringToInt.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\CreateEmptyObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\CreateObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\CreateScene.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\CurveColor.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\CurveFloat.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\CurveFsmAction.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\CurveRect.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\CurveVector3.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\CutToCamera.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DebugBool.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DebugDrawShape.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DebugEnum.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DebugFloat.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DebugFsmVariable.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DebugGameObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DebugInt.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DebugLog.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DebugObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DebugVector2.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DebugVector3.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DestroyComponent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DestroyObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DestroyObjects.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DestroySelf.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DetachChildren.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DeviceOrientationEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DeviceShakeEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DontDestroyOnLoad.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DrawDebugLine.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DrawDebugRay.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DrawFullscreenColor.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DrawStateLabel.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\DrawTexture.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\EaseColor.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\EaseFloat.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\EaseFsmAction.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\EaseRect.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\EaseVector3.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\EnableAnimation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\EnableBehaviour.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\EnableFog.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\EnableFSM.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\EnableGUI.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\EnumCompare.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\EnumSwitch.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Explosion.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FindChild.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FindClosest.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FindGameObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FinishFSM.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Flicker.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FloatAbs.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FloatAdd.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FloatAddMultiple.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FloatChanged.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FloatClamp.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FloatCompare.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FloatDivide.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FloatInterpolate.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FloatMultiply.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FloatOperator.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FloatSignTest.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FloatSubtract.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FloatSwitch.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FormatString.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ForwardAllEvents.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ForwardEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FsmArraySet.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FsmEventOptions.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FsmStateActionAnimatorBase.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FsmStateSwitch.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\FsmStateTest.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GameCenterConnect.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GameCenterGetAchievement.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GameCenterGetProperties.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GameCenterReportAchievement.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GameCenterReportScore.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GameCenterRequestAchievements.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GameCenterRequestScore.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GameCenterResetAchievements.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GameCenterShowAchievements.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GameCenterShowLeaderBoard.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GameObjectChanged.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GameObjectCompare.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GameObjectCompareTag.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GameObjectHasChildren.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GameObjectIsChildOf.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GameObjectIsNull.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GameObjectIsVisible.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GameObjectTagSwitch.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetACosine.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAngleToTarget.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorApplyRootMotion.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorBody.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorBoneGameObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorBool.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorCullingMode.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorCurrentStateInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorCurrentStateInfoIsName.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorCurrentStateInfoIsTag.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorCurrentTransitionInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorCurrentTransitionInfoIsName.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorCurrentTransitionInfoIsUserName.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorDelta.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorFeetPivotActive.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorFloat.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorGravityWeight.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorHumanScale.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorIKGoal.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorInt.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorIsHuman.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorIsLayerInTransition.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorIsMatchingTarget.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorIsParameterControlledByCurve.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorLayerCount.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorLayerName.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorLayersAffectMassCenter.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorLayerWeight.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorLeftFootBottomHeight.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorNextStateInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorPivot.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorPlayBackSpeed.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorPlayBackTime.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorRightFootBottomHeight.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorRoot.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorSpeed.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAnimatorTarget.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetASine.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAtan.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAtan2.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAtan2FromVector2.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAtan2FromVector3.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAxis.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetAxisVector.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetButton.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetButtonDown.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetButtonUp.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetChild.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetChildCount.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetChildNum.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetCollision2dInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetCollisionInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetColorRGBA.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetComponent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetControllerCollisionFlags.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetControllerHitInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetCosine.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetDeviceAcceleration.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetDeviceRoll.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetDistance.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetEventInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetFsmArray.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetFsmArrayItem.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetFsmBool.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetFsmColor.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetFsmEnum.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetFsmFloat.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetFsmGameObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetFsmInt.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetFsmMaterial.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetFsmObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetFsmQuaternion.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetFsmRect.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetFsmState.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetFsmString.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetFsmTexture.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetFsmVariable.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetFsmVariables.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetFsmVector2.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetFsmVector3.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetIPhoneSettings.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetJointBreak2dInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetJointBreakInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetKey.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetKeyDown.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetKeyUp.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetLastEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetLayer.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetMainCamera.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetMass.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetMass2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetMaterial.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetMaterialTexture.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetMouseButton.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetMouseButtonDown.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetMouseButtonUp.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetMouseX.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetMouseY.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetName.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetNextChild.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetNextLineCast2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetNextOverlapArea2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetNextOverlapCircle2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetNextOverlapPoint2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetNextRayCast2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetOwner.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetParent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetParticleCollisionInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetPosition.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetPreviousStateName.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetProperty.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetQuaternionEulerAngles.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetQuaternionFromRotation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetQuaternionMultipliedByQuaternion.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetQuaternionMultipliedByVector.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetRandomChild.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetRandomObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetRaycastAllInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetRayCastHit2dInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetRaycastHitInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetRectFields.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetRoot.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetRotation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetScale.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetSceneActionBase.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetSceneActivateChangedEventData.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetSceneBuildIndex.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetSceneCount.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetSceneCountInBuildSettings.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetSceneIsDirty.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetSceneIsLoaded.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetSceneIsValid.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetSceneLoadedEventData.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetSceneName.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetScenePath.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetSceneProperties.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetSceneRootCount.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetSceneRootGameObjects.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetSceneUnloadedEventData.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetScores.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetScreenHeight.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetScreenWidth.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetSine.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetSingleScore.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetSpeed.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetSpeed2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetStringLeft.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetStringLength.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetStringRight.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetSubstring.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetSystemDateTime.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetTag.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetTagCount.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetTan.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetTimeInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetTouchCount.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetTouchInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetTransform.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetTrigger2dInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetTriggerInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetVector2Length.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetVector2XY.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetVector3XYZ.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetVectorLength.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetVelocity.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetVelocity2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetVertexCount.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GetVertexPosition.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GotoPreviousState.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUIAction.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUIBox.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUIButton.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUIContentAction.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUIElementHitTest.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GuiFocusControl.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUIHorizontalSlider.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILabel.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutAction.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutBeginArea.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutBeginAreaFollowObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutBeginCentered.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutBeginHorizontal.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutBeginScrollView.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutBeginVertical.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutBox.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutButton.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutConfirmPasswordField.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutEmailField.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutEndArea.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutEndCentered.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutEndHorizontal.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutEndScrollView.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutEndVertical.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutFlexibleSpace.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutFloatField.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutFloatLabel.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutHorizontalSlider.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutIntField.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutIntLabel.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutLabel.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutPasswordField.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutRepeatButton.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutSpace.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutTextField.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutTextLabel.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutToggle.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutToolbar.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUILayoutVerticalSlider.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GuiSetNextControlName.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUITooltip.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\GUIVerticalSlider.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\HasComponent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\IntAdd.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\IntChanged.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\IntClamp.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\IntCompare.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\IntOperator.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\IntSwitch.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\InverseTransformDirection.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\InverseTransformPoint.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\InvokeMethod.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\IsFixedAngle2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\IsKinematic.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\IsKinematic2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\IsSleeping.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\IsSleeping2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenFsmAction.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenLookFrom.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenLookTo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenLookUpdate.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenMoveAdd.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenMoveBy.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenMoveFrom.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenMoveTo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenMoveUpdate.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenPause.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenPunchPosition.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenPunchRotation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenPunchScale.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenResume.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenRotateAdd.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenRotateBy.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenRotateFrom.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenRotateTo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenRotateUpdate.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenScaleAdd.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenScaleBy.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenScaleFrom.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenScaleTo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenScaleUpdate.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenShakePosition.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenShakeRotation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenShakeScale.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\iTweenStop.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\KillDelayedEvents.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\LineCast2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\LoadLevel.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\LoadLevelNum.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\LoadScene.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\LoadSceneAsynch.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\LookAt.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\LookAt2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\LookAt2dGameObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\MergeScenes.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\MouseLook.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\MouseLook2.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\MousePick.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\MousePick2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\MousePick2dEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\MousePickEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\MoveGameObjectToScene.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\MoveObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\MoveTowards.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\NavMeshAgentAnimatorSynchronizer.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\NextFrameEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ObjectCompare.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PerSecond.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PlayAnimation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PlayerPrefsDeleteAll.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PlayerPrefsDeleteKey.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PlayerPrefsGetFloat.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PlayerPrefsGetInt.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PlayerPrefsGetString.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PlayerPrefsHasKey.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PlayerPrefsSetFloat.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PlayerPrefsSetInt.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PlayerPrefsSetString.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PlayRandomAnimation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PlayRandomSound.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PlaySound.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PmtCheckIfPrefabPoolExists.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PmtCreatePool.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PmtCreatePrefabPool.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PmtDeSpawn.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PmtDestroyAllPools.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PmtDestroyPool.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PmtGetPoolGroup.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PmtGetPoolInstancesCount.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PmtGetPoolsCount.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\PmtSpawn.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\QuaternionAngleAxis.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\QuaternionBaseAction.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\QuaternionCompare.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\QuaternionEuler.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\QuaternionInverse.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\QuaternionLerp.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\QuaternionLookRotation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\QuaternionLowPassFilter.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\QuaternionRotateTowards.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\QuaternionSlerp.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\RandomBool.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\RandomEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\RandomFloat.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\RandomInt.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\RandomWait.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Raycast.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\RayCast2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\RaycastAll.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\RebuildTextures.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\RectContains.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\RectOverlaps.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\RemoveMixingTransform.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ResetGUIMatrix.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ResetInputAxes.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\RestartLevel.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\RewindAnimation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Rotate.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\RotateGUI.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\RunFSM.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\RunFSMAction.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SampleCurve.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ScaleGUI.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ScaleTime.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ScreenPick.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ScreenPick2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\ScreenToWorldPoint.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SelectRandomColor.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SelectRandomGameObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SelectRandomString.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SelectRandomVector2.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SelectRandomVector3.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SendActiveSceneChangedEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SendEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SendEventByName.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SendEventToFsm.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SendMessage.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SendRandomEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SendSceneLoadedEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SendSceneUnloadedEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SequenceEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetActiveScene.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAllFsmGameObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAmbientLight.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAnimationSpeed.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAnimationTime.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAnimationWeight.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAnimatorApplyRootMotion.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAnimatorBody.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAnimatorBool.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAnimatorCullingMode.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAnimatorFeetPivotActive.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAnimatorFloat.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAnimatorIKGoal.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAnimatorInt.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAnimatorLayersAffectMassCenter.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAnimatorLayerWeight.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAnimatorLookAt.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAnimatorPlayBackSpeed.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAnimatorPlayBackTime.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAnimatorSpeed.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAnimatorStabilizeFeet.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAnimatorTarget.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAnimatorTrigger.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAudioClip.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAudioLoop.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAudioPitch.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetAudioVolume.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetBackgroundColor.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetBoolValue.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetCameraCullingMask.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetCameraFOV.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetCollider2dIsTrigger.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetColorRGBA.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetColorValue.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetDrag.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetEnumValue.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetEventData.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetEventTarget.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetFlareStrength.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetFloatValue.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetFogColor.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetFogDensity.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetFsmArray.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetFsmArrayItem.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetFsmBool.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetFsmColor.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetFsmEnum.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetFsmFloat.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetFsmGameObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetFsmInt.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetFsmMaterial.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetFsmObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetFsmQuaternion.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetFsmRect.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetFsmString.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetFsmTexture.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetFsmVariable.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetFsmVector2.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetFsmVector3.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetGameObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetGameVolume.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetGravity.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetGravity2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetGravity2dScale.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetGUIAlpha.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetGUIBackgroundColor.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetGUIColor.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetGUIContentColor.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetGUIDepth.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetGuiEnabled.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetGUISkin.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetGUIText.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetGUITexture.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetGUITextureAlpha.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetGUITextureColor.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetHaloStrength.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetHingeJoint2dProperties.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetIntFromFloat.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetIntValue.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetIsFixedAngle2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetIsKinematic.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetIsKinematic2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetJointConnectedBody.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetLayer.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetLightColor.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetLightCookie.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetLightFlare.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetLightIntensity.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetLightRange.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetLightSpotAngle.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetLightType.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetMainCamera.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetMass.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetMass2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetMaterial.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetMaterialColor.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetMaterialFloat.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetMaterialTexture.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetMouseCursor.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetName.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetObjectValue.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetParent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetPosition.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetProceduralBoolean.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetProceduralColor.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetProceduralFloat.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetProceduralVector2.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetProceduralVector3.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetProperty.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetRandomMaterial.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetRandomRotation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetRectFields.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetRectValue.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetRotation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetScale.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetShadowStrength.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetSkybox.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetStringValue.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetTag.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetTagsOnChildren.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetTextureOffset.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetTextureScale.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetVector2Value.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetVector2XY.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetVector3Value.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetVector3XYZ.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetVelocity.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetVelocity2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetVisibility.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SetWheelJoint2dProperties.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Sleep.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Sleep2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SmoothFollowAction.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SmoothLookAt.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SmoothLookAt2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SmoothLookAtDirection.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\StartCoroutine.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\StopAnimation.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\StringChanged.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\StringCompare.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\StringContains.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\StringJoin.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\StringReplace.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\StringSplit.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\StringSwitch.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\SwipeGestureEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\TakeScreenshot.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\TouchEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\TouchGUIEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\TouchObject2dEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\TouchObjectEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\TransformDirection.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\TransformInputToWorldSpace.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\TransformPoint.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Translate.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Trigger2dEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\TriggerEvent.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\UnloadScene.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\UnloadSceneAsynch.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\UseGravity.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\UseGUILayout.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector2Add.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector2AddXY.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector2ClampMagnitude.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector2HighPassFilter.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector2Interpolate.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector2Invert.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector2Lerp.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector2LowPassFilter.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector2MoveTowards.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector2Multiply.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector2Normalize.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector2Operator.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector2PerSecond.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector2RotateTowards.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector2Subtract.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector3Add.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector3AddXYZ.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector3ClampMagnitude.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector3HighPassFilter.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector3Interpolate.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector3Invert.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector3Lerp.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector3LowPassFilter.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector3Multiply.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector3Normalize.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector3Operator.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector3PerSecond.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector3RotateTowards.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Vector3Subtract.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\Wait.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\WakeAllRigidBodies.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\WakeAllRigidBodies2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\WakeUp.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\WakeUp2d.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\Actions\WorldToScreenPoint.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\HutongGames\PlayMaker\UpdateHelper.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\idolObjectInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\IncrementRenderQueue.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\informationButton.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\InGameUI.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\InputDisplay.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\InputHandler.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\InstanceHandlerDelegateExample.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iTween.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iTweenFSMEvents.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\iTweenFSMType.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\LeaderBoardSample.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\listFunctions.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\loadingTextScript.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\localFilterClass.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\manualBitsExplode.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\MenuBackgroundReplay.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\MenuMusic.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\missedPointRegister.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\missedPoints.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\missedPointsDisplay.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\MonoPInvokeCallbackAttribute.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\MusicEnder.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\nameEnter.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\NoSettingsHere.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\NSH.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\objectLogger.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\objPrefabList.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ObscuredFloatTest.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ObscuredIntTest.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ObscuredPrefsTest.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ObscuredStringTest.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ObscuredVector3Test.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\OnCreatedDelegateExample.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\OnSpawnedExample.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Parser.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ParticleWaitTest.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\PathologicalGames\InstanceHandler.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\PathologicalGames\PoolManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\PathologicalGames\PrefabPool.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\PathologicalGames\PrefabsDict.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\PathologicalGames\PreRuntimePoolItem.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\PathologicalGames\SpawnPool.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\PathologicalGames\SpawnPoolsDict.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\PerformanceObscuredTests.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\PhysicsSettings.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\playback.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\playbackObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\playbackPoolObject.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\playerIdentification.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\PlayMakerRPCProxy.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\PointTouch.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Prefabs.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Properties\AssemblyInfo.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\reader.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ReadOnlyDictionary.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ReallySimpleAudioSpawner.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ReallySimpleParticleSpawner.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\recorder.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\recording_class.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\replayAudioMan.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\replayTrailMesh.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\ReplayVelocityCalculator.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\replayVisuals.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\rotator.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\scorePoint.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Seed.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Seed_BetterPractise.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Seed_Cope.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Seed_Debug.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Seed_FPS.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Seed_Ghost.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Seed_GodMode.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Seed_NoDeath.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Seed_NoHors.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Seed_Pentablocks.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Seed_Practice.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Seed_Trehors.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\Seed_Void.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\SeedCopier.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\SeedManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\setEnableIfWebGl.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\setTextToVersion.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\SettingsHandler.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\SettingsScripts.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\SFB\ExtensionFilter.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\SFB\IStandaloneFileBrowser.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\SFB\StandaloneFileBrowser.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\SFB\StandaloneFileBrowserWindows.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\SFB\WindowWrapper.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\SimpleBinderForButons.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\SimpleButtonKeyBinder.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\SimpleButtonStateScript.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\SimpleSpawner.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\SkinManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\SlowdownPatch.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\SpeedUpHandler.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\staticSlopeV.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\StatsHandler.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\StreamExtensions.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\TargetFrameRate.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\tester.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\toolBarManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\TopdownCam.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\TopdownMovement.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\TrackMouseMovement.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\trailFix.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\trailtest.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\UISettings.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\UnityStandardAssets\ImageEffects\AAMode.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\UnityStandardAssets\ImageEffects\BloomScreenBlendMode.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\UnityStandardAssets\ImageEffects\HDRBloomMode.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\UnityStandardAssets\ImageEffects\ImageEffectBase.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\UnityStandardAssets\ImageEffects\LensflareStyle34.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\UnityStandardAssets\ImageEffects\PostEffectsBase.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\UnityStandardAssets\ImageEffects\PostEffectsHelper.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\UnityStandardAssets\ImageEffects\Quads.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\UnityStandardAssets\ImageEffects\Triangles.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\UnityStandardAssets\ImageEffects\TweakMode34.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\updateManager.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\VelocityDisplay.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\VERSION_INFORMATION.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\vertSlowdownDetector.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\webglScreenDisabler.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\WeightedRandom.cs" />
+     <Compile Include="Assets\Scripts\Assembly-CSharp\wordFilter.cs" />
+     <None Include="Assets\Shader\Unlit_gradient.shader" />
+     <None Include="Assets\Resources\PlayMakerAssemblies.txt" />
+     <None Include="Assets\Shader\UIHSVShift.shader" />
+     <None Include="Assets\StreamingAssets\words.txt" />
+ <Reference Include="UnityEngine.AIModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.AIModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.ARModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.ARModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.AccessibilityModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.AccessibilityModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.AnimationModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.AnimationModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.AssetBundleModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.AssetBundleModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.AudioModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.AudioModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.BaselibModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.BaselibModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.ClothModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.ClothModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.CoreModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.CoreModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.CrashReportingModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.CrashReportingModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.DirectorModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.DirectorModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.FileSystemHttpModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.FileSystemHttpModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.GameCenterModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.GameCenterModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.GridModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.GridModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.HotReloadModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.HotReloadModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.IMGUIModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.IMGUIModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.ImageConversionModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.ImageConversionModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.InputModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.InputModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.JSONSerializeModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.JSONSerializeModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.LocalizationModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.LocalizationModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.ParticleSystemModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.ParticleSystemModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.PerformanceReportingModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.PerformanceReportingModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.PhysicsModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.PhysicsModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.Physics2DModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.Physics2DModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.ProfilerModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.ProfilerModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.ScreenCaptureModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.ScreenCaptureModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.SharedInternalsModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.SharedInternalsModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.SpatialTrackingModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.SpatialTrackingModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.SpriteMaskModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.SpriteMaskModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.SpriteShapeModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.SpriteShapeModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.StreamingModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.StreamingModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.StyleSheetsModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.StyleSheetsModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.SubstanceModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.SubstanceModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.TLSModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.TLSModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.TerrainModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.TerrainModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.TerrainPhysicsModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.TerrainPhysicsModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.TextCoreModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.TextCoreModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.TextRenderingModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.TextRenderingModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.TilemapModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.TilemapModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.TimelineModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.TimelineModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UIModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.UIModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UIElementsModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.UIElementsModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UNETModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.UNETModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UmbraModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.UmbraModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UnityAnalyticsModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityAnalyticsModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UnityConnectModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityConnectModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UnityTestProtocolModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityTestProtocolModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UnityWebRequestModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UnityWebRequestAssetBundleModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestAssetBundleModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UnityWebRequestAudioModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestAudioModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UnityWebRequestTextureModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestTextureModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UnityWebRequestWWWModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.UnityWebRequestWWWModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.VFXModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.VFXModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.VRModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.VRModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.VehiclesModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.VehiclesModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.VideoModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.VideoModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.WebGLModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/PlaybackEngines/WebGLSupport/Managed/UnityEngine.WebGLModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.WindModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.WindModule.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.XRModule">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/UnityEngine/UnityEngine.XRModule.dll</HintPath>
+ </Reference>
+ <Reference Include="Unity.Locator">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/Managed/Unity.Locator.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.UI">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/UnityExtensions/Unity/GUISystem/UnityEngine.UI.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.TestRunner">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/UnityExtensions/Unity/TestRunner/UnityEngine.TestRunner.dll</HintPath>
+ </Reference>
+ <Reference Include="nunit.framework">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/UnityExtensions/Unity/TestRunner/net35/unity-custom/nunit.framework.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.Timeline">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/UnityExtensions/Unity/Timeline/RuntimeEditor/UnityEngine.Timeline.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.Networking">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/UnityExtensions/Unity/Networking/UnityEngine.Networking.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.GoogleAudioSpatializer">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/UnityExtensions/Unity/UnityGoogleAudioSpatializer/RuntimeEditor/UnityEngine.GoogleAudioSpatializer.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityEngine.SpatialTracking">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/UnityExtensions/Unity/UnitySpatialTracking/RuntimeEditor/UnityEngine.SpatialTracking.dll</HintPath>
+ </Reference>
+ <Reference Include="ConditionalExpression">
+ <HintPath>C:/Users/jacob/Desktop/Files/Creations/Slope++/Slope++/Assets/Plugins/ConditionalExpression.dll</HintPath>
+ </Reference>
+ <Reference Include="Ookii.Dialogs">
+ <HintPath>C:/Users/jacob/Desktop/Files/Creations/Slope++/Slope++/Assets/Plugins/Ookii.Dialogs.dll</HintPath>
+ </Reference>
+ <Reference Include="PlayMaker">
+ <HintPath>C:/Users/jacob/Desktop/Files/Creations/Slope++/Slope++/Assets/Plugins/PlayMaker.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Runtime.CompilerServices.Unsafe">
+ <HintPath>C:/Users/jacob/Desktop/Files/Creations/Slope++/Slope++/Assets/Plugins/System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Windows.Forms">
+ <HintPath>C:/Users/jacob/Desktop/Files/Creations/Slope++/Slope++/Assets/Plugins/System.Windows.Forms.dll</HintPath>
+ </Reference>
+ <Reference Include="Unity.Analytics.DataPrivacy">
+ <HintPath>C:/Users/jacob/Desktop/Files/Creations/Slope++/Slope++/Assets/Plugins/Unity.Analytics.DataPrivacy.dll</HintPath>
+ </Reference>
+ <Reference Include="Unity.Analytics.StandardEvents">
+ <HintPath>C:/Users/jacob/Desktop/Files/Creations/Slope++/Slope++/Assets/Plugins/Unity.Analytics.StandardEvents.dll</HintPath>
+ </Reference>
+ <Reference Include="Unity.TextMeshPro">
+ <HintPath>C:/Users/jacob/Desktop/Files/Creations/Slope++/Slope++/Assets/Plugins/Unity.TextMeshPro.dll</HintPath>
+ </Reference>
+ <Reference Include="mscorlib">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/mscorlib.dll</HintPath>
+ </Reference>
+ <Reference Include="System">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/System.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Core">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/System.Core.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Runtime.Serialization">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/System.Runtime.Serialization.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Xml">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/System.Xml.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Xml.Linq">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/System.Xml.Linq.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Numerics">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/System.Numerics.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Numerics.Vectors">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/System.Numerics.Vectors.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Net.Http">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/System.Net.Http.dll</HintPath>
+ </Reference>
+ <Reference Include="Microsoft.CSharp">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Microsoft.CSharp.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Data">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/System.Data.dll</HintPath>
+ </Reference>
+ <Reference Include="Microsoft.Win32.Primitives">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/Microsoft.Win32.Primitives.dll</HintPath>
+ </Reference>
+ <Reference Include="netstandard">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/netstandard.dll</HintPath>
+ </Reference>
+ <Reference Include="System.AppContext">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.AppContext.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Collections.Concurrent">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Collections.Concurrent.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Collections">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Collections.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Collections.NonGeneric">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Collections.NonGeneric.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Collections.Specialized">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Collections.Specialized.dll</HintPath>
+ </Reference>
+ <Reference Include="System.ComponentModel.Annotations">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.ComponentModel.Annotations.dll</HintPath>
+ </Reference>
+ <Reference Include="System.ComponentModel">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.ComponentModel.dll</HintPath>
+ </Reference>
+ <Reference Include="System.ComponentModel.EventBasedAsync">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.ComponentModel.EventBasedAsync.dll</HintPath>
+ </Reference>
+ <Reference Include="System.ComponentModel.Primitives">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.ComponentModel.Primitives.dll</HintPath>
+ </Reference>
+ <Reference Include="System.ComponentModel.TypeConverter">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.ComponentModel.TypeConverter.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Console">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Console.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Data.Common">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Data.Common.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Diagnostics.Contracts">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Diagnostics.Contracts.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Diagnostics.Debug">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Diagnostics.Debug.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Diagnostics.FileVersionInfo">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Diagnostics.FileVersionInfo.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Diagnostics.Process">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Diagnostics.Process.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Diagnostics.StackTrace">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Diagnostics.StackTrace.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Diagnostics.TextWriterTraceListener">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Diagnostics.TextWriterTraceListener.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Diagnostics.Tools">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Diagnostics.Tools.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Diagnostics.TraceSource">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Diagnostics.TraceSource.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Drawing.Primitives">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Drawing.Primitives.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Dynamic.Runtime">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Dynamic.Runtime.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Globalization.Calendars">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Globalization.Calendars.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Globalization">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Globalization.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Globalization.Extensions">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Globalization.Extensions.dll</HintPath>
+ </Reference>
+ <Reference Include="System.IO.Compression.ZipFile">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.IO.Compression.ZipFile.dll</HintPath>
+ </Reference>
+ <Reference Include="System.IO">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.IO.dll</HintPath>
+ </Reference>
+ <Reference Include="System.IO.FileSystem">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.IO.FileSystem.dll</HintPath>
+ </Reference>
+ <Reference Include="System.IO.FileSystem.DriveInfo">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.IO.FileSystem.DriveInfo.dll</HintPath>
+ </Reference>
+ <Reference Include="System.IO.FileSystem.Primitives">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.IO.FileSystem.Primitives.dll</HintPath>
+ </Reference>
+ <Reference Include="System.IO.FileSystem.Watcher">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.IO.FileSystem.Watcher.dll</HintPath>
+ </Reference>
+ <Reference Include="System.IO.IsolatedStorage">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.IO.IsolatedStorage.dll</HintPath>
+ </Reference>
+ <Reference Include="System.IO.MemoryMappedFiles">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.IO.MemoryMappedFiles.dll</HintPath>
+ </Reference>
+ <Reference Include="System.IO.Pipes">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.IO.Pipes.dll</HintPath>
+ </Reference>
+ <Reference Include="System.IO.UnmanagedMemoryStream">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.IO.UnmanagedMemoryStream.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Linq">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Linq.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Linq.Expressions">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Linq.Expressions.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Linq.Parallel">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Linq.Parallel.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Linq.Queryable">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Linq.Queryable.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Net.Http.Rtc">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Net.Http.Rtc.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Net.NameResolution">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Net.NameResolution.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Net.NetworkInformation">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Net.NetworkInformation.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Net.Ping">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Net.Ping.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Net.Primitives">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Net.Primitives.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Net.Requests">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Net.Requests.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Net.Security">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Net.Security.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Net.Sockets">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Net.Sockets.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Net.WebHeaderCollection">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Net.WebHeaderCollection.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Net.WebSockets.Client">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Net.WebSockets.Client.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Net.WebSockets">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Net.WebSockets.dll</HintPath>
+ </Reference>
+ <Reference Include="System.ObjectModel">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.ObjectModel.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Reflection">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Reflection.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Reflection.Emit">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Reflection.Emit.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Reflection.Emit.ILGeneration">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Reflection.Emit.ILGeneration.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Reflection.Emit.Lightweight">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Reflection.Emit.Lightweight.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Reflection.Extensions">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Reflection.Extensions.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Reflection.Primitives">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Reflection.Primitives.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Resources.Reader">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Resources.Reader.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Resources.ResourceManager">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Resources.ResourceManager.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Resources.Writer">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Resources.Writer.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Runtime.CompilerServices.VisualC">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Runtime.CompilerServices.VisualC.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Runtime">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Runtime.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Runtime.Extensions">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Runtime.Extensions.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Runtime.Handles">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Runtime.Handles.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Runtime.InteropServices">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Runtime.InteropServices.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Runtime.InteropServices.RuntimeInformation">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Runtime.InteropServices.RuntimeInformation.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Runtime.InteropServices.WindowsRuntime">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Runtime.InteropServices.WindowsRuntime.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Runtime.Numerics">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Runtime.Numerics.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Runtime.Serialization.Formatters">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Runtime.Serialization.Formatters.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Runtime.Serialization.Json">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Runtime.Serialization.Json.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Runtime.Serialization.Primitives">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Runtime.Serialization.Primitives.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Runtime.Serialization.Xml">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Runtime.Serialization.Xml.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Security.Claims">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Security.Claims.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Security.Cryptography.Algorithms">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Security.Cryptography.Algorithms.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Security.Cryptography.Csp">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Security.Cryptography.Csp.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Security.Cryptography.Encoding">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Security.Cryptography.Encoding.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Security.Cryptography.Primitives">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Security.Cryptography.Primitives.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Security.Cryptography.X509Certificates">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Security.Cryptography.X509Certificates.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Security.Principal">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Security.Principal.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Security.SecureString">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Security.SecureString.dll</HintPath>
+ </Reference>
+ <Reference Include="System.ServiceModel.Duplex">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.ServiceModel.Duplex.dll</HintPath>
+ </Reference>
+ <Reference Include="System.ServiceModel.Http">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.ServiceModel.Http.dll</HintPath>
+ </Reference>
+ <Reference Include="System.ServiceModel.NetTcp">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.ServiceModel.NetTcp.dll</HintPath>
+ </Reference>
+ <Reference Include="System.ServiceModel.Primitives">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.ServiceModel.Primitives.dll</HintPath>
+ </Reference>
+ <Reference Include="System.ServiceModel.Security">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.ServiceModel.Security.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Text.Encoding">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Text.Encoding.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Text.Encoding.Extensions">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Text.Encoding.Extensions.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Text.RegularExpressions">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Text.RegularExpressions.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Threading">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Threading.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Threading.Overlapped">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Threading.Overlapped.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Threading.Tasks">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Threading.Tasks.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Threading.Tasks.Parallel">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Threading.Tasks.Parallel.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Threading.Thread">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Threading.Thread.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Threading.ThreadPool">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Threading.ThreadPool.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Threading.Timer">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Threading.Timer.dll</HintPath>
+ </Reference>
+ <Reference Include="System.ValueTuple">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.ValueTuple.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Xml.ReaderWriter">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Xml.ReaderWriter.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Xml.XDocument">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Xml.XDocument.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Xml.XmlDocument">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Xml.XmlDocument.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Xml.XmlSerializer">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Xml.XmlSerializer.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Xml.XPath">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Xml.XPath.dll</HintPath>
+ </Reference>
+ <Reference Include="System.Xml.XPath.XDocument">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/4.7.1-api/Facades/System.Xml.XPath.XDocument.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityScript">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/unityscript/UnityScript.dll</HintPath>
+ </Reference>
+ <Reference Include="UnityScript.Lang">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/unityscript/UnityScript.Lang.dll</HintPath>
+ </Reference>
+ <Reference Include="Boo.Lang">
+ <HintPath>C:/Program Files/Unity/Hub/Editor/2018.4.27f1/Editor/Data/MonoBleedingEdge/lib/mono/unityscript/Boo.Lang.dll</HintPath>
+ </Reference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+  
+</Project>
