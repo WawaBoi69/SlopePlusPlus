@@ -1,6 +1,6 @@
 Win64
 PlayerPath?
-C:/Users/jacob/Desktop/Files/Creations/Slope++/Windows Build/Slope Plus.exe
+C:/Users/jacob/Desktop/Files/Creations/Slope++/Windows Build/Slope Plus+.exe
 SceneListBegin?
 Assets/Scene/slopeSandbox.unity
 SceneListEnd?
@@ -274,7 +274,7 @@ ea9f6f5bb33fc9202a8526587887a464 Assembly-CSharp.dll:.PerformanceObscuredTests
 a748860bf53a3dd31d61ab47f9f6aa2d Assembly-CSharp.dll:.Seed_GodMode
 5699c5f2004ed92f6fc777ed8b4d733e Assembly-CSharp.dll:.DeleteAndCreateInSameFrame
 d251bf88db6c95a6b1aa0b69298da9ef UnityEngine.SpatialTracking.dll:UnityEngine.SpatialTracking.TrackedPoseDriver
-edb9903ff5af4fa9426432f15b17c01d Assembly-CSharp.dll:.GlobalUIHSVManager
+aa3d17f4845d7836fe9bcd69d30c00c0 Assembly-CSharp.dll:.GlobalUIHSVManager
 4158d38b78ded120c822b3dae2091794 Assembly-CSharp.dll:.GuiController
 e686f3c1011429b41e0a20f13c16d626 Assembly-CSharp.dll:.CanvasSampleOpenFileImage
 40a0280b41596b6614242e827fa3b934 Assembly-CSharp.dll:.SettingsHandler
@@ -308,7 +308,7 @@ ea57faabae16aa65bb2904962cc95038 Assembly-CSharp.dll:.replayAudioMan
 8187f53fd66f82b7513f59a83f08a305 Assembly-CSharp.dll:.StatsHandler
 720347eb01411fd7e2988b51e9ae0e0d Assembly-CSharp.dll:.dynamicSlopeV
 71bb6a6b6c8f052f948db64c7dd3ca4f Assembly-CSharp.dll:.vertSlowdownDetector
-7c3a638a1ca69e6ee566734c16ed539e Assembly-CSharp.dll:.SkinManager
+e76b61ce9322326841a37f1fda7f15ef Assembly-CSharp.dll:.SkinManager
 c09cd4949ce22b68272c5acff6407645 Assembly-CSharp.dll:.Seed_Ghost
 8ad8758ba4e2376f3869e4ef7fe9bbf0 Assembly-CSharp.dll:.basisStuff
 7a9a32430b559055f5b9fe6855ff19ca Assembly-CSharp.dll:.ActTesterGUI
@@ -327,3 +327,4 @@ c906b7a0acc99b5f3071c5002c65001a Assembly-CSharp.dll:PathologicalGames.SpawnPool
 e3a712cb0ce958c1ae0790f13e999933 Assembly-CSharp.dll:.InputDisplay
 926843605fc9c6960cb5640e301a5cdb Assembly-CSharp.dll:.forceOff
 71bb6a6b6c8f052f948db64c7dd3ca4f Assembly-CSharp.dll:.IncrementRenderQueue
+c0f41b6536e6941afcc63578a0babf82 Assembly-CSharp.dll:.CopyColourButton

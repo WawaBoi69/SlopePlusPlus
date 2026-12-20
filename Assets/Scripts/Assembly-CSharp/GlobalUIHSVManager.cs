@@ -4,6 +4,9 @@ using UnityEngine.UI;
 
 public class GlobalUIHSVManager : MonoBehaviour
 {
+    [Header("Shader Reference")]
+    public Shader hsvShader; // <-- Drag your UIHSVShift shader here!
+
     [Header("Sliders")]
     public Slider hueSlider;
     public Slider satSlider;
@@ -32,10 +35,9 @@ public class GlobalUIHSVManager : MonoBehaviour
     private float currentSatShift = 0f;
     private float currentValShift = 0f;
 
-    void Start()
+        void Start()
     {
-        // 1. Create one temporary material from the shader and apply it to all Images
-        Shader hsvShader = Shader.Find("UI/HSVShift");
+        // Uses the direct Inspector reference so Unity NEVER strips it from builds
         if (hsvShader != null)
         {
             sharedTempMaterial = new Material(hsvShader);
@@ -49,8 +51,10 @@ public class GlobalUIHSVManager : MonoBehaviour
         }
         else
         {
-            Debug.LogError("Could not find shader 'UI/HSVShift'. Make sure you saved the shader file!");
+            Debug.LogError("Please assign the UIHSVShift shader to GlobalUIHSVManager in the Inspector!");
         }
+
+        // ... rest of Start() stays identical ...
 
         // 2. Cache all legacy Unity UI Text elements
         Text[] allTexts = GetComponentsInChildren<Text>(true);
@@ -89,16 +93,16 @@ public class GlobalUIHSVManager : MonoBehaviour
         return false;
     }
 
-    private void SetupSlider(Slider slider, float startValue, UnityEngine.Events.UnityAction<float> callback)
-    {
-        if (slider == null) return;
+private void SetupSlider(Slider slider, float startValue, UnityEngine.Events.UnityAction<float> callback)
+{
+    if (slider == null) return;
 
-        slider.minValue = 0f;
-        slider.maxValue = 1f;
-        slider.value = startValue;
-        slider.onValueChanged.AddListener(callback);
-    }
-
+    slider.minValue = 0f;
+    slider.maxValue = 1f;
+    // don't force a value here, the ball skin saves and loads these sliders
+    slider.onValueChanged.AddListener(callback);
+    callback(slider.value); // apply whatever the slider currently holds
+}
     public void UpdateHue(float val)
     {
         currentHueShift = Mathf.Repeat(val - neutralHue, 1f);

@@ -15,6 +15,8 @@ public class MenuBackgroundReplay : MonoBehaviour
 
     private AudioSource menuSource;
     private bool playing;
+    private bool starting;
+    private bool skipped;
     private int oldSeed;
     private bool oldSetSeed;
 
@@ -24,15 +26,79 @@ public class MenuBackgroundReplay : MonoBehaviour
     private RigidbodyConstraints startConstraints;
     private bool startMeshVisible;
     private bool startFallZone;
-        private bool starting;
     private bool savedStart;
+
+    private void Awake()
+    {
+        menuSource = gameObject.AddComponent<AudioSource>();
+        menuSource.playOnAwake = false;
+        menuSource.loop = true;
+    }
 
     private void Update()
     {
-        if (!playing && !starting && controller.menuScreen.activeInHierarchy)
+        if (Time.frameCount % 120 == 0)
+    Debug.Log("BG update: playing=" + playing + " starting=" + starting + " skipped=" + skipped + " menuActive=" + controller.menuScreen.activeInHierarchy + " inGame=" + controller.InGame);
+        if (!controller.menuScreen.activeInHierarchy) skipped = false;
+
+        if (!playing && !starting && !skipped && !controller.InGame && controller.menuScreen.activeInHierarchy)
         {
             starting = true;
             StartCoroutine(Begin());
+        }
+        else if (!playing && !starting && !skipped && controller.InGame && controller.menuScreen.activeInHierarchy)
+        {
+            // a live run is behind the menu: let Begin decide (replay or freeze)
+            starting = true;
+            StartCoroutine(Begin());
+        }
+    }
+
+    private bool IsValidReplay(string path)
+    {
+        try
+        {
+            FileInfo fi = new FileInfo(path);
+            return fi.Exists && fi.Length > 512;
+        }
+        catch { return false; }
+    }
+
+    // Copies the bundled replay (Assets/Resources/menu-fallback.bytes) to disk
+private string GetFallbackPath()
+{
+    TextAsset ta = Resources.Load<TextAsset>("menu-fallback");
+    if (ta == null)
+    {
+        Debug.LogWarning("BG fallback: Resources/menu-fallback not found");
+        return null;
+    }
+    string fb = Application.persistentDataPath + "/menu-fallback.rply";
+    try { File.WriteAllBytes(fb, ta.bytes); return fb; }
+    catch (System.Exception e)
+    {
+        Debug.LogWarning("BG fallback: could not write " + fb + ": " + e.Message);
+        return null;
+    }
+}
+
+    // Tries to start a replay; if the file is bad, undoes it and returns false
+    private bool TryStart(string replayPath)
+    {
+        try
+        {
+            player.onRunStart(replayPath);
+            if (player.route_info == null || player.route_info.numberFrames < 10)
+                throw new System.Exception("Replay has no frames");
+            return true;
+        }
+        catch (System.Exception e)
+        {
+            Debug.LogWarning("Menu replay failed (" + replayPath + "): " + e.Message);
+            player.CancelInvoke("delayedTurnOn");
+            try { player.stop_player(); } catch { }
+            RestoreBall();
+            return false;
         }
     }
 
@@ -41,8 +107,8 @@ public class MenuBackgroundReplay : MonoBehaviour
         yield return null;
         starting = false;
 
-        string path = Application.persistentDataPath + "/save-2.rply";
-        if (playing || player == null || player.running || !File.Exists(path)) yield break;
+Debug.Log("BG Begin: playing=" + playing + " player=" + (player != null) + " running=" + (player != null && player.running));
+if (playing || player == null || player.running) yield break;
 
         // Only save the ball's state the first time, so it isn't saved mid-death
         if (!savedStart)
@@ -59,25 +125,38 @@ public class MenuBackgroundReplay : MonoBehaviour
         oldSeed = controller.seed;
         oldSetSeed = controller.isSetSeed();
 
-        player.onRunStart(path);
-        replayAudioMan.singleton.audioPlayer.mute = true;
+        string replayPath = Application.persistentDataPath + "/save-2.rply";
+        Debug.Log("BG save-2 valid=" + IsValidReplay(replayPath) + " path=" + replayPath);
+        bool ok = IsValidReplay(replayPath) && TryStart(replayPath);
+        Debug.Log("BG started=" + ok);
+        if (!ok)
+        {
+            string fb = GetFallbackPath();
+            ok = fb != null && TryStart(fb);
+        }
+        if (!ok)
+        {
+            skipped = true;
+            if (controller.InGame) controller.FreezeForMenu();
+            yield break;
+        }
+
         playing = true;
 
+        replayAudioMan.singleton.audioPlayer.mute = true;
         player.replayHUD.SetActive(false);
         if (inGameHud != null) inGameHud.SetActive(false);
 
-        if (menuSource == null) menuSource = gameObject.AddComponent<AudioSource>();
-        menuSource.playOnAwake = false;
-        menuSource.loop = true;
+        if (gameMusic != null) gameMusic.mute = true;
         bool useAlt = PlayerPrefs.GetString("PREFS-ALTMENUSONG", "") == "L";
         menuSource.clip = (useAlt && altSong != null) ? altSong : mainSong;
-        menuSource.Play();
+        if (gameMusic != null) menuSource.volume = gameMusic.volume;
+        if (menuSource.clip != null) menuSource.Play();
     }
 
     private void LateUpdate()
     {
         if (!playing) return;
-                controller.Background.SetActive(false); // the menu turns this on, which can hide the replay
 
         player.scoreDisplay.gameObject.SetActive(false);
         player.tutorial.gameObject.SetActive(false);
@@ -95,30 +174,16 @@ public class MenuBackgroundReplay : MonoBehaviour
         if (menuSource.clip != wanted)
         {
             menuSource.clip = wanted;
-            menuSource.Play();
+            if (wanted != null) menuSource.Play();
         }
 
+        if (player.route_info == null || player.route_info.numberFrames < 10) return;
         if (player.pos >= player.route_info.numberFrames - 2) player.jumpToFrame(1);
     }
 
-    public void StopBackground()
+    private void RestoreBall()
     {
-        StopAllCoroutines();
-                starting = false;
-        if (!playing) return;
-        playing = false;
-
-        menuSource.Stop();
-        if (gameMusic != null) gameMusic.mute = false;
-
-        AudioClip chosenSong = (gameMusic != null) ? gameMusic.clip : null;
-
-        player.CancelInvoke("delayedTurnOn");
-        player.stop_player();
-        replayAudioMan.singleton.audioPlayer.mute = false;
-
-        if (gameMusic != null && chosenSong != null) gameMusic.clip = chosenSong;
-
+        if (!savedStart) return;
         Rigidbody ball = player.player;
         ball.isKinematic = startKinematic;
         ball.constraints = startConstraints;
@@ -140,7 +205,31 @@ public class MenuBackgroundReplay : MonoBehaviour
         FsmVariables.GlobalVariables.GetFsmInt("Score").Value = 0;
         controller.seedSet(oldSeed, oldSetSeed);
         controller.runIsFromGallery = false;
-                controller.Background.SetActive(true);
+    }
+
+    public void StopBackground()
+    {
+        StopAllCoroutines();
+        starting = false;
+        if (!playing) return;
+        playing = false;
+
+        menuSource.Stop();
+
+        // stop_player() restores the previous clip, so keep the song the player chose
+        AudioClip chosenSong = (gameMusic != null) ? gameMusic.clip : null;
+
+        player.CancelInvoke("delayedTurnOn");
+        player.stop_player();
+        replayAudioMan.singleton.audioPlayer.mute = false;
+
+        if (gameMusic != null)
+        {
+            gameMusic.mute = false;
+            if (chosenSong != null) gameMusic.clip = chosenSong;
+        }
+
+        RestoreBall();
     }
 
     private void OnDisable()

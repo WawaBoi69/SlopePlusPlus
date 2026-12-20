@@ -665,6 +665,10 @@ public class GuiController : MonoBehaviour
 			InGameAudio.UnPause();
 		}
 	}
+	public void FreezeForMenu()
+{
+    SetPaused(true);
+}
 	private void ShowQuitGame()
 	{
 		prevState = currentState;
